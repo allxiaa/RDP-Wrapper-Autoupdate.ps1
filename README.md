@@ -15,6 +15,7 @@ rdpwrap.ini}
 
 ### Example folder:
 - `RDPWInst.exe`
+- `rdpwrap.dll`
 - `Autoupdate.ps1`
 - `rdpwrap_new.ini`
 
